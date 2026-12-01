@@ -1,0 +1,6 @@
+{
+  "name": "The Nativity Atlas",
+  "description": "An archival encyclopedia and interactive world atlas documenting Christmas and December midwinter traditions across every country on Earth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
